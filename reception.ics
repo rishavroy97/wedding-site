@@ -1,12 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Rishav and Titas//Invitation//EN
+PRODID:-//Titas and Rishav//Invitation//EN
 BEGIN:VEVENT
 UID:20270131-rishav-titas@santiniketan.local
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Rishav & Titas Reception Dinner
+SUMMARY:Titas & Rishav Bou Bhaat
 LOCATION:Raja Palace Banquet Hall\, Kolkata\, West Bengal
 END:VEVENT
 END:VCALENDAR

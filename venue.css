@@ -38,8 +38,7 @@
   z-index:-1;
   pointer-events:none;
   user-select:none;
-  opacity:.6;
-  mask-image:linear-gradient(transparent 10%,#0006 38%,#000 86%);
+  opacity:1;
 }
 #venue .resort img {
   width:var(--sketch-width);

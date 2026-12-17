@@ -1,4 +1,4 @@
-# Rishav & Titas
+# Titas & Rishav
 
 Open `index.html` directly to preview. No server or dependencies are needed to view the invitation.
 
@@ -6,7 +6,7 @@ Open `index.html` directly to preview. No server or dependencies are needed to v
 
 Edit the HTML sections in `templates/`. Run `node build.mjs` here to regenerate `index.html` and `style.css`. Run `node build.mjs --check` to verify both files without writing. The builder uses only Node’s built-in modules.
 
-Keep the approved opening banner unchanged unless Rishav and Titas request a revision. The build checks the banner template, its CSS and couple illustration against `banner.lock.json`. Preserve that baseline. Shared styles and scripts can still affect the banner. Scope future styles to the section being edited, such as `#events`, and check the preview after shared changes.
+Keep the approved opening banner unchanged unless Titas and Rishav request a revision. The build checks the banner template, its CSS and couple illustration against `banner.lock.json`. Preserve that baseline. Shared styles and scripts can still affect the banner. Scope future styles to the section being edited, such as `#events`, and check the preview after shared changes.
 
 The page order is in `build.mjs`. Theme rules live in `palettes.css` and interactive behaviour lives in `invite.js`.
 

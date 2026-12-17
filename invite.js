@@ -1,11 +1,3 @@
-const formUrl = null; // Replace null with the guest-facing Google Form URL in quotes.
-const rsvp = document.querySelector('#rsvp');
-if (formUrl) {
-  rsvp.href = formUrl;
-  rsvp.removeAttribute('aria-disabled');
-  rsvp.textContent = 'RSVP ↗';
-}
-
 function countdown() {
   const days = Math.ceil((Date.parse('2027-01-29T00:00:00+05:30') - Date.now()) / 86400000);
   document.querySelector('#count').textContent = days > 0

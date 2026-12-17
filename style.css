@@ -43,8 +43,7 @@ b{font-weight:normal;color:#743d21}
 }
 #closing .guest-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:30px auto}
 #closing .action {margin:0;min-width:224px;padding:15px 18px;border:1px solid var(--red)}
-#closing [aria-disabled="true"] {background:transparent;color:var(--red);cursor:default;transform:none}
-#closing #rsvp span {font-size:11px;letter-spacing:.08em}
+#closing #rsvp {background:var(--red);color:var(--paper)}
 #closing .dates {display:grid;grid-template-columns:1fr 1fr;max-width:1080px;margin:40px auto 52px}
 #closing .dates>div+div {border-left:1px solid var(--gold)}
 #closing .dates p {margin:10px auto 18px}

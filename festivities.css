@@ -55,17 +55,17 @@
 body:has(.ivory :checked) #events small {color:#79401e}
 #events .day {display:flex;align-items:center;gap:3%;margin:30px auto 0;font-size:clamp(16px,2vw,21px);font-style:italic}
 #events .day::before,#events .day::after {content:"";flex:1;height:1px;background:var(--gold);opacity:.65}
-#events .stops {margin-top:24px}
+#events .day + :is(.stops,.shared) {margin-top:36px}
 #events .stops>div::before,#events .shared::before {
   content:"";display:block;width:9px;height:9px;margin:0 auto 18px;
   background:var(--gold);transform:rotate(45deg);outline:1px solid var(--gold);outline-offset:3px;
 }
-#events .stops>div::after,#events .shared+.shared::after {
+#events .stops>div::after,#events .day+.shared::after {
   content:"";position:absolute;bottom:calc(100% + 8px);height:16px;left:50%;border-left:1px solid var(--gold)
 }
 #events .stops+.stops {margin-top:46px}
 #events .stops+.stops>div::after {height:30px}
-#events h4 {margin:0;font:normal clamp(19px,2.6vw,30px)/1.2 Georgia,serif;text-wrap:balance}
+#events h4 {margin:0;font:italic clamp(19px,2.6vw,30px)/1.2 Georgia,serif;text-wrap:balance}
 #events .stops p {font-size:clamp(14px,1.7vw,17px);line-height:1.5;margin:8px auto 0;max-width:240px;text-wrap:balance}
 #events .join {display:block;width:100%;height:clamp(60px,8vw,95px);margin:12px 0 6px;color:var(--gold)}
 #events .shared {position:relative}
@@ -74,9 +74,7 @@ body:has(.ivory :checked) #events small {color:#79401e}
 #events .event-icon {display:block;width:clamp(66px,8vw,94px);height:auto;margin:0 auto 12px;color:var(--gold);fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 #events .shared .event-icon {width:clamp(100px,12vw,144px);margin-bottom:20px}
 body:has(.ivory :checked) #events .event-icon {color:#985a1b}
-#events .shared+.shared {margin-top:80px}
-#events .shared+.shared::after {height:55px}
-#events .route {font-size:clamp(19px,3vw,29px);font-style:italic;margin:22px auto 0}
+#events .route {font:inherit;margin:22px auto 0}
 @media(max-width:540px){
  #events {padding-block:52px}
  #events h2 {font-size:36px}

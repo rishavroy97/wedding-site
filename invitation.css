@@ -9,11 +9,15 @@
   pointer-events:none;
   top:13px;
   left:14px;
-  width:min(12%,148px);
+  width:min(21%,300px);
   height:calc(100% - 38px);
-  background:url("assets/garlands.svg") top left / 100% auto no-repeat;
+  /* Each side occupies 166 of the 549 units in the original artwork. */
+  background:url("assets/garlands.svg") top left / 330.72% auto no-repeat;
 }
-#invite::after {left:auto;right:14px;transform:scaleX(-1)}
+#invite::after {left:auto;right:14px;background-position:top right}
+@media(max-width:1100px){
+  #invite::before,#invite::after{width:calc(14% - 14px)}
+}
 @media(max-width:760px){
   #invite{padding-inline:12%}
   #invite::before,#invite::after{width:calc(12% - 14px)}

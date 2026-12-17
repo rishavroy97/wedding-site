@@ -12,6 +12,12 @@ i{color:var(--gold)}
 button{background:transparent;border:1px solid var(--gold);border-radius:50%;width:42px;height:42px;font-size:21px;color:inherit;cursor:pointer}
 button[aria-pressed=true],.action{background:var(--red);color:var(--paper)}
 section{padding:90px 6%}
+main > section {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  align-content:center;
+}
 small,.action,nav{font:600 12px/1.6 Arial,sans-serif;text-transform:uppercase;letter-spacing:.17em}
 small,em{display:block}
 .action{display:inline-block;padding:15px 26px;margin-top:30px;border-radius:3px;transition:transform .3s}

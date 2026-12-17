@@ -15,35 +15,28 @@ function countdown() {
 countdown();
 setInterval(countdown, 30000);
 
-// A quiet, original bell melody, played only on request.
-const music = document.querySelector('button');
-let audio, timer;
-music.onclick = () => {
-  if (audio) {
-    clearInterval(timer);
-    audio.close();
-    audio = null;
-  } else {
-    audio = new AudioContext();
-    const notes = [1, 7, 9, 14, 12, 9, 7, 4, 2, 4, 7, 9, 7, 2, 0, null];
-    let index = 0;
-    function play() {
-      const step = notes[index++ % notes.length];
-      if (step === null) return;
-      const tone = audio.createOscillator();
-      const volume = audio.createGain();
-      const t = audio.currentTime;
-      tone.frequency.value = 293.66 * 2 ** (step / 12);
-      volume.gain.setValueAtTime(0, t);
-      volume.gain.linearRampToValueAtTime(.055, t + .08);
-      volume.gain.exponentialRampToValueAtTime(.0001, t + 3);
-      tone.connect(volume).connect(audio.destination);
-      tone.start();
-      tone.stop(t + 3);
-    }
-    play();
-    timer = setInterval(play, 750);
+const music = document.querySelector('header button');
+const track = new Audio('assets/music.mp3');
+track.loop = true;
+track.volume = 0.4;
+
+function showPlayback(playing) {
+  music.setAttribute('aria-pressed', String(playing));
+  music.title = playing ? 'Pause music' : 'Play music';
+  music.setAttribute('aria-label', music.title);
+}
+async function startMusic() {
+  try {
+    await track.play();
+    showPlayback(!track.paused);
+  } catch (error) {
+    if (error.name !== 'AbortError') showPlayback(false);
   }
-  music.setAttribute('aria-pressed', String(!!audio));
-  music.setAttribute('aria-label', audio ? 'Stop music' : 'Play music');
+}
+music.onclick = () => {
+  if (track.paused) startMusic();
+  else track.pause();
 };
+track.onpause = () => showPlayback(false);
+track.onerror = () => showPlayback(false);
+window.addEventListener('pagehide', () => track.pause());

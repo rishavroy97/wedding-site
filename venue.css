@@ -2,7 +2,11 @@
   background:#f1dfbb;
   color:#73341e;
   outline-color:#b99159;
-  padding:60px 6% 0;
+  position:relative;
+  isolation:isolate;
+  --sketch-width:max(21vw,clamp(340px,40vw,620px));
+  /* Reserve the drawing's full height and a gap below the map links. */
+  padding:60px 6% calc(var(--sketch-width) * 434 / 1132 + 32px);
   overflow:hidden;
 }
 #venue h2 {margin:0 auto 42px}
@@ -25,10 +29,27 @@
 #venue h3 {margin:16px 0 8px;font-size:clamp(29px,3vw,44px);text-wrap:balance}
 #venue p {margin:0}
 #venue .action {--ink:#841e1c;--reverse:#fff6e3;margin-top:22px}
-#venue .resort {display:block;width:114%;margin:18px -7% 0;opacity:.7;mix-blend-mode:multiply}
+#venue .resort {
+  position:absolute;
+  inset:auto 0 0;
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  z-index:-1;
+  pointer-events:none;
+  user-select:none;
+  opacity:.6;
+  mask-image:linear-gradient(transparent 10%,#0006 38%,#000 86%);
+}
+#venue .resort img {
+  width:var(--sketch-width);
+  max-width:none;
+  height:auto;
+  flex:none;
+}
+#venue .resort img:nth-child(even) {transform:scaleX(-1)}
 @media(max-width:740px){
   #venue .locations {display:block}
   #venue .locations > div {display:block;padding:0}
   #venue .locations > div + div {border:0;border-top:1px solid #b99159;margin:30px auto 0;padding-top:30px}
-  #venue .resort {width:184%;margin:28px -42% 0}
 }

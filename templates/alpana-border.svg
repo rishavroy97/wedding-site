@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="100%" focusable="false">
+  <defs>
+    <pattern id="BORDER_ID" width="16" height="72" patternUnits="userSpaceOnUse">
+      <path d="M2 0V72M7 0Q3 18 7 36T7 72" stroke="currentColor" fill="none" stroke-width="1"/>
+      <path fill="currentColor" d="M5 19Q5 9 14 5Q14 13 5 19ZM6 33Q6 23 15 19Q15 27 6 33ZM9 56Q8 47 15 43Q16 50 9 56Z"/>
+      <path d="M10 64l2-4 2 4-2 4Z" fill="currentColor"/>
+    </pattern>
+  </defs>
+  <rect width="16" height="100%" fill="url(#BORDER_ID)"/>
+</svg>

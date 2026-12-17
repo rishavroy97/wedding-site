@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+  <g id="rosette" fill="var(--paper)">
+    <path d="M0-6Q3-9 4-4Q9-3 6 0Q9 3 4 4Q3 9 0 6Q-3 9-4 4Q-9 3-6 0Q-9-3-4-4Q-3-9 0-6Z"/>
+    <circle r="2" fill="currentColor"/>
+  </g>
+  <symbol id="feast" viewBox="0 0 120 88">
+    <ellipse cx="60" cy="58" rx="51" ry="18"/>
+    <path d="M9 58Q11 82 60 82T111 58M19 60Q60 81 101 60"/>
+    <path fill="var(--paper)" d="M33 55Q34 29 58 29T83 55Q58 64 33 55Z"/>
+    <path d="M42 47l3-2m5-6 3 1m8-3 3 2m6 5 3 1m-19 5 3-2m8 4 2-1"/>
+    <path d="M52 22C44 15 57 13 51 6M63 22C55 15 69 13 63 6"/>
+    <g fill="var(--paper)"><path d="M12 42Q14 66 36 55L40 42ZM78 42Q81 66 103 55L106 42Z"/>
+    <ellipse cx="26" cy="42" rx="14" ry="5"/><ellipse cx="92" cy="42" rx="14" ry="5"/></g>
+    <path d="M20 43q6-5 12 0M87 43q4-6 10 0"/>
+  </symbol>
+  <symbol id="kalash" viewBox="0 0 120 88">
+    <path d="M60 39Q41 28 60 5Q79 28 60 39ZM60 10Q52 24 60 34"/>
+    <path d="M57 39Q39 15 21 25Q34 26 43 40Q27 33 18 50Q37 41 47 46M63 39Q81 15 99 25Q86 26 77 40Q93 33 102 50Q83 41 73 46"/>
+    <path fill="var(--paper)" d="M43 43C46 51 26 52 35 68Q44 82 60 79Q76 82 85 68C94 52 74 51 77 43Z"/>
+    <rect x="39" y="38" width="42" height="6" rx="3"/>
+    <path d="M35 56Q60 64 85 56M35 65Q60 73 85 65M41 81H79"/>
+    <use href="#rosette" x="60" y="63"/>
+  </symbol>
+  <symbol id="turmeric" viewBox="0 0 120 88">
+    <path d="M15 46Q21 75 53 75T91 46M31 79H75M21 58Q53 67 85 58M24 64Q53 72 82 64"/>
+    <ellipse cx="53" cy="46" rx="38" ry="7"/>
+    <path fill="var(--paper)" d="M23 47Q34 42 41 36Q53 23 65 36L82 47Q53 55 23 47Z"/>
+    <path d="M66 36L91 11Q98 6 99 14L75 42M39 43l6-3m6-2 3-2"/>
+    <use href="#rosette" x="26" y="23"/><use href="#rosette" x="95" y="64"/><use href="#rosette" x="83" y="74"/>
+  </symbol>
+  <symbol id="mandap" viewBox="0 0 120 88">
+    <path d="M6 79H114M11 75H109M16 74V24H23V74M97 74V24H104V74M10 24V16H110V24ZM14 16Q60-5 106 16"/>
+    <path d="M23 25Q60 57 97 25M23 25Q45 40 60 24Q75 40 97 25M24 26Q32 51 21 54M96 26Q88 51 99 54M15 54H24M96 54H105"/>
+    <use href="#rosette" x="19" y="20"/><use href="#rosette" x="60" y="19"/><use href="#rosette" x="101" y="20"/>
+    <path d="M44 66H76L71 74H49ZM54 66Q46 60 56 54L56 59Q62 54 60 46Q76 60 66 66M60 66L63 60L64 66"/>
+  </symbol>
+  <symbol id="departure" viewBox="0 0 120 88">
+    <path d="M17 68H9V53Q9 42 25 40L33 24Q36 19 45 19H70Q77 19 90 40Q109 41 111 55V68H103M77 68H43"/>
+    <path d="M32 40L40 25H54V40ZM60 25H71L83 40H60ZM10 54H110M15 48H23M99 48H106"/>
+    <g fill="var(--paper)"><circle cx="30" cy="67" r="11"/><circle cx="90" cy="67" r="11"/></g>
+    <circle cx="30" cy="67" r="5"/><circle cx="90" cy="67" r="5"/>
+    <path d="M30 41Q60 73 90 41M60 16C43 6 57 1 60 9C63 1 77 6 60 16Z"/>
+    <use href="#rosette" x="60" y="56"/>
+  </symbol>
+  <symbol id="dinner" viewBox="0 0 120 88">
+    <path d="M14 61H106L99 68H21ZM22 61A38 36 0 0 1 98 61M30 55Q34 37 50 34M50 68L45 77H75L70 68M34 80H86"/>
+    <use href="#rosette" x="60" y="19"/>
+    <path d="M23 16Q24 26 32 26Q24 26 23 36Q22 26 14 26Q22 26 23 16ZM96 7Q97 19 106 19Q97 19 96 31Q95 19 86 19Q95 19 96 7Z"/>
+  </symbol>
+</defs>
+</svg>

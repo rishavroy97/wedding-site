@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 440">
+ <defs>
+  <linearGradient id="blade" x1="0" y1="1" x2=".7" y2="0">
+   <stop stop-color="#163f30"/><stop offset=".6" stop-color="#547634"/><stop offset="1" stop-color="#a1aa45"/>
+  </linearGradient>
+  <linearGradient id="shade" x2="1" y2=".3">
+   <stop stop-color="#173f2e"/><stop offset="1" stop-color="#668139"/>
+  </linearGradient>
+  <g id="leaf" stroke-linejoin="round">
+   <path fill="url(#blade)" stroke="#bfac5a" stroke-width="1.5" d="M0 0C-33-17-47-72-45-110L-17-130L-45-117Q-47-146-38-182L-13-198L-36-189C-27-231-4-262 12-282C31-252 43-225 45-195L21-205L46-188Q52-151 45-128L17-144L44-122Q41-88 32-70L12-82L30-65Q20-25 0 0Z"/>
+   <path fill="url(#shade)" d="M0 0Q-3-160 12-282C31-252 43-225 45-195L21-205L46-188Q52-151 45-128L17-144L44-122Q41-88 32-70L12-82L30-65Q20-25 0 0"/>
+   <g fill="none" stroke="#e7d277" stroke-linecap="round">
+    <path opacity=".53" stroke-width="1.15" d="M0-25Q-20-41-32-45M0-42L-38-67M0-62L-42-85M0-80L-44-102M0-108L-42-132M1-126L-41-150M2-144L-39-169M3-167L-32-192M4-188L-28-208M5-205L-21-226M7-224L-12-240M9-243L-3-255M0-33L24-56M0-61L33-91M0-82L39-114M1-111L45-146M2-132L46-166M3-154L44-185M4-181L43-210M5-199L37-225M7-219L31-241M9-238L24-256"/>
+    <path stroke-width="3" d="M-12 76Q-1 27 0 0Q-3-160 12-280"/>
+   </g>
+  </g>
+ </defs>
+ <use xlink:href="#leaf" transform="translate(3 325) rotate(9) scale(1.03 1.12)"/>
+ <use xlink:href="#leaf" transform="translate(1 383) rotate(30) scale(1.1 1.16)"/>
+ <use xlink:href="#leaf" transform="translate(-14 424) rotate(59) scale(.94 .82)"/>
+ <use xlink:href="#leaf" transform="translate(-5 450) rotate(13) scale(.88 .74)"/>
+</svg>
+

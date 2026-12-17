@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 112 470">
+<defs>
+ <radialGradient id="saffron" cx=".36" cy=".32" r=".7">
+  <stop stop-color="#ffdf66"/><stop offset=".57" stop-color="#f49c16"/><stop offset="1" stop-color="#ca490e"/>
+ </radialGradient>
+ <linearGradient id="brass">
+  <stop stop-color="#90501a"/><stop offset=".4" stop-color="#ffe28a"/><stop offset="1" stop-color="#a95a11"/>
+ </linearGradient>
+ <g id="bloom">
+  <path fill="url(#saffron)" stroke="#ba500e" stroke-width=".45" d="M0-10Q4-14 6-9Q12-9 10-4Q15 0 10 4Q12 10 6 9Q3 14 0 10Q-4 14-6 9Q-12 10-10 4Q-15 0-10-4Q-12-9-6-9Q-3-14 0-10"/>
+  <path fill="none" stroke="#b5440c" stroke-width="1.1" opacity=".68" d="M-8 0Q-9-6-4-5Q-2-9 1-6Q7-8 6-3Q11 1 6 3Q5 8 1 6Q-5 9-5 4Q-10 4-8 0M-3 2Q-6-2-2-2Q1-6 2-2Q6 0 2 2Q0 5-3 2"/>
+  <circle r="1.8" fill="#ffcf44"/>
+ </g>
+ <g id="leaves" fill="#486134" stroke="#344b26" stroke-width=".5">
+  <path d="M0 0Q-12-5-15 12Q-5 11 0 0Q5 11 15 12Q12-5 0 0"/>
+  <path stroke="#c7b552" fill="none" d="M-13 9L0 0L13 9"/>
+ </g>
+ <g id="chain">
+  <path d="M0 0V88" stroke="#b27124" stroke-width="1.4"/>
+  <use xlink:href="#leaves" y="34"/>
+  <use xlink:href="#bloom" y="9"/>
+  <use xlink:href="#bloom" transform="translate(0 24) rotate(30)"/>
+  <use xlink:href="#bloom" y="38"/>
+  <g fill="url(#brass)"><circle cy="55" r="4"/><circle cy="77" r="4"/></g>
+  <path fill="#ac2920" d="M0 58Q-12 66 0 74Q12 66 0 58"/>
+ </g>
+ <g id="bell" fill="url(#brass)" stroke="#965019" stroke-width=".7">
+  <circle cy="24" r="4"/>
+  <path d="M-3 4V0H3V4C13 7 6 16 14 21Q0 25-14 21C-6 16-13 7-3 4Z"/>
+  <path d="M-10 17Q0 20 10 17M-6 7Q0 9 6 7" fill="none"/>
+ </g>
+ <g id="short">
+  <use xlink:href="#chain"/><use xlink:href="#chain" y="88"/><use xlink:href="#bell" y="176"/>
+ </g>
+</defs>
+<g transform="translate(24 0)">
+ <use xlink:href="#chain"/><use xlink:href="#chain" y="88"/><use xlink:href="#chain" y="176"/>
+ <use xlink:href="#short" y="264"/>
+</g>
+<g transform="translate(62 0) scale(.88)"><use xlink:href="#chain"/><use xlink:href="#short" y="88"/></g>
+<use xlink:href="#short" transform="translate(94 0) scale(.65)"/>
+</svg>

@@ -1,0 +1,37 @@
+#invite {
+  position:relative;
+  padding-inline:max(44px,14%);
+  padding-block:clamp(36px,5vw,64px) 72px;
+}
+#invite::before,#invite::after {
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  top:13px;
+  left:14px;
+  width:min(12%,148px);
+  height:calc(100% - 38px);
+  background:url("assets/garlands.svg") top left / 100% auto no-repeat;
+}
+#invite::after {left:auto;right:14px;transform:scaleX(-1)}
+@media(max-width:760px){
+  #invite{padding-inline:12%}
+  #invite::before,#invite::after{width:calc(12% - 14px)}
+  #invite h3{font-size:min(7.5vw,32px)}
+}
+#invite .weds {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(9px,1.2vw,18px);
+  font:italic clamp(23px,2.2vw,32px)/1.2 Georgia,serif;
+}
+#invite .weds::before,#invite .weds::after {
+  content:"";
+  width:min(29%,138px);
+  aspect-ratio:138/34;
+  background:url("assets/weds.svg") center / contain no-repeat;
+}
+#invite .weds::after {transform:scaleX(-1)}
+body:has(.ivory :checked) #invite .weds::before,
+body:has(.ivory :checked) #invite .weds::after {filter:brightness(1.7)}

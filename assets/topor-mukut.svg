@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 130" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <linearGradient id="gold" x2="0" y2="1">
+   <stop stop-color="#f4ce78"/><stop offset=".54" stop-color="#b67526"/><stop offset="1" stop-color="#90551a"/>
+  </linearGradient>
+  <linearGradient id="green" x2="1" y2=".65">
+   <stop stop-color="#94a752"/><stop offset="1" stop-color="#27533b"/>
+  </linearGradient>
+  <g id="betel">
+   <path d="M89 111Q65 105 56 88" stroke="#987331" stroke-width="3" fill="none"/>
+   <path d="M58 90C33 108 20 80 9 47C30 59 52 43 66 60C76 72 71 85 58 90Z" fill="url(#green)" stroke="#566631" stroke-width="1.6"/>
+   <path d="M58 90Q39 72 12 50M58 90Q44 93 32 84M58 90Q68 75 59 63M45 78Q49 66 45 57M45 78Q34 79 25 72M32 67L31 57" fill="none" stroke="#e2cd79" stroke-width="1.25"/>
+  </g>
+  <g id="flower" fill="#fff4d6" stroke="#bd802d" stroke-width="1.4">
+   <path d="M0-7Q4-10 5-5Q10-4 7 0Q10 4 5 5Q4 10 0 7Q-4 10-5 5Q-10 4-7 0Q-10-4-5-5Q-4-10 0-7Z"/>
+   <circle r="3.2" fill="#a6231a"/>
+  </g>
+ </defs>
+ <use xlink:href="#betel"/><use xlink:href="#betel" transform="translate(300) scale(-1 1)"/>
+ <g stroke="#aa7024" stroke-width="2" fill="#fff4d6">
+  <path d="M73 103Q81 69 93 57L98 40L110 21L122 40L127 57Q139 69 147 103Q110 90 73 103Z"/>
+  <path d="M110 26Q98 17 110 5Q122 17 110 26Z" fill="url(#gold)"/>
+  <path d="M97 41Q110 33 123 41L123 46Q110 39 97 46ZM90 60Q110 49 130 60L132 66Q110 55 88 66ZM80 82Q110 68 140 82L142 88Q110 74 78 88Z" fill="url(#gold)"/>
+  <path d="M72 103Q110 85 148 103L146 110Q110 94 74 110Z"/>
+  <path d="M157 105Q158 89 150 72Q163 73 169 85Q171 64 182 68Q181 54 194 44Q207 54 206 68Q217 64 219 85Q225 73 238 72Q230 89 231 105Q194 91 157 105Z"/>
+  <path d="M156 101Q194 84 232 101L231 109Q194 94 157 109Z" fill="url(#gold)"/>
+  <path d="M194 87Q173 73 194 55Q215 73 194 87Z" fill="#ae281e"/>
+  <path d="M184 88Q166 87 177 76ZM204 88Q222 87 211 76Z" fill="url(#gold)"/>
+ </g>
+ <g fill="#a5231b">
+  <circle cx="110" cy="30" r="3"/><circle cx="110" cy="49" r="3"/>
+  <circle cx="97" cy="70" r="3"/><circle cx="123" cy="70" r="3"/>
+  <circle cx="93" cy="89" r="3"/><circle cx="127" cy="89" r="3"/>
+  <circle cx="194" cy="40" r="4"/>
+ </g>
+ <use xlink:href="#flower" x="110" y="67"/><use xlink:href="#flower" x="110" y="89"/>
+ <use xlink:href="#flower" x="74" y="111"/><use xlink:href="#flower" x="145" y="111"/>
+ <use xlink:href="#flower" x="194" y="72"/><use xlink:href="#flower" x="194" y="96"/>
+ <use xlink:href="#flower" x="162" y="89"/><use xlink:href="#flower" x="226" y="89"/>
+</svg>

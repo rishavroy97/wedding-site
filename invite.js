@@ -25,10 +25,24 @@ async function startMusic() {
     if (error.name !== 'AbortError') showPlayback(false);
   }
 }
+// If audible autoplay is blocked, retry during the first invitation tap.
+function firstTap(event) {
+  if (!music.contains(event.target) && track.paused) startMusic();
+}
+function clearRetry() {
+  document.removeEventListener('click', firstTap, true);
+}
 music.onclick = () => {
+  clearRetry();
   if (track.paused) startMusic();
   else track.pause();
 };
+track.onplaying = clearRetry;
 track.onpause = () => showPlayback(false);
 track.onerror = () => showPlayback(false);
-window.addEventListener('pagehide', () => track.pause());
+window.addEventListener('pagehide', () => {
+  clearRetry();
+  track.pause();
+});
+document.addEventListener('click', firstTap, {capture:true, once:true});
+startMusic();

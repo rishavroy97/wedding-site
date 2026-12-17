@@ -41,3 +41,44 @@ body:not(:has(.ivory :checked)) b {color:inherit}
 body:not(:has(.ivory :checked)) article img {
   mix-blend-mode:normal; mask-image:none; outline:1px solid var(--gold); outline-offset:5px;
 }
+#closing .farewell {display:contents}
+#closing .farewell-vine {display:none}
+body:has(.ivory :checked) #venue {
+  background:linear-gradient(#f0d6a8,#e5bb83);
+  outline-color:#a66b34;
+}
+body:has(.ivory :checked) #closing {
+  display:flex;
+  flex-direction:column;
+  padding:clamp(54px,8vh,90px) 0 0;
+}
+body:has(.ivory :checked) #closing .dates {width:88%;margin-bottom:clamp(48px,8vh,90px)}
+body:has(.ivory :checked) #closing .farewell {
+  --red:#fcf5e7;
+  --paper:#681719;
+  position:relative;
+  display:block;
+  flex:1;
+  align-content:center;
+  background:linear-gradient(120deg,#561116,#801c20 50%,#561116);
+  color:var(--red);
+  padding:clamp(60px,8vw,96px) max(38px,9%);
+  outline:1px solid #d8a85f;
+  outline-offset:-12px;
+  text-wrap:balance;
+}
+body:has(.ivory :checked) #closing .farewell-vine {
+  display:block;
+  position:absolute;
+  top:18px;
+  left:15px;
+  right:15px;
+  height:calc(100% - 36px);
+  pointer-events:none;
+  color:#edbb72;
+}
+#closing .farewell-vine svg {position:absolute;left:0}
+#closing .farewell-vine svg:last-child {left:auto;right:0;transform:scaleX(-1)}
+body:has(.ivory :checked) #closing .farewell h3 {margin-top:0}
+body:has(.ivory :checked) #closing .farewell em {color:#ffda9c;margin-bottom:0}
+body:has(.ivory :checked) #closing #rsvp:is(:hover,:focus-visible) {background:#ffda9c}

@@ -16,7 +16,7 @@ const paper = read('templates/paper.svg');
 const border = read('templates/alpana-border.svg');
 const ornaments = ['left','right'].map(side => border.replaceAll('BORDER_ID', 'vine-' + side)).join('');
 const html = sections.map(name => {
-  const part = read('templates/' + name + '.html').replace('<!-- theme switch -->', () => read('templates/themes.html')).replace('<!-- alpana -->', () => ornaments).replace('<!-- event icons -->', () => read('templates/event-icons.svg'));
+  const part = read('templates/' + name + '.html').replace('<!-- theme switch -->', () => read('templates/themes.html')).replace('<!-- farewell border -->', () => ornaments.replaceAll('vine-', 'farewell-')).replace('<!-- alpana -->', () => ornaments).replace('<!-- event icons -->', () => read('templates/event-icons.svg'));
   if (name === 'banner') return part;
   return part.replace(/^<(?:section|header)\b[^>]*>/, opening =>
     opening + '\n' + paper.replaceAll('PAPER_ID', 'paper-' + name));

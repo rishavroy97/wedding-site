@@ -1,3 +1,4 @@
+:root {--venue-paper:#f1dfbb}
 .paper-grain {
   display:none;
   position:absolute;
@@ -43,8 +44,8 @@ body:not(:has(.ivory :checked)) article img {
 }
 #closing .farewell {display:contents}
 #closing .farewell-vine {display:none}
+body:has(.ivory :checked) {--venue-paper:linear-gradient(#f0d6a8,#e5bb83)}
 body:has(.ivory :checked) #venue {
-  background:linear-gradient(#f0d6a8,#e5bb83);
   --rule-color:#a66b34;
 }
 body:has(.ivory :checked) #closing {

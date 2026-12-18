@@ -13,7 +13,7 @@ function countdown() {
 countdown();
 setInterval(countdown, 30000);
 
-const music = document.querySelector('.controls > button');
+const music = document.querySelector('#music-toggle');
 const track = new Audio('assets/music.mp3');
 track.loop = true;
 track.volume = 0.4;

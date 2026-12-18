@@ -167,6 +167,38 @@ main > .cover {padding-bottom:clamp(56px,7vw,80px)}
   .animated .day:not(.play)::before,.animated .day:not(.play)::after,
   .animated :is(.stops,.shared):not(.play) .event-icon {opacity:0}
 }
+
+/* Keep playback within reach even when the header is off screen. */
+#music-toggle {
+  position:fixed;
+  z-index:10;
+  right:calc(clamp(12px,2vw,28px) + env(safe-area-inset-right,0px));
+  bottom:calc(clamp(16px,2vw,28px) + env(safe-area-inset-bottom,0px));
+  display:grid;
+  place-items:center;
+  width:clamp(46px,4vw,54px);
+  height:clamp(46px,4vw,54px);
+  background:#841e1c;
+  color:#fff4dc;
+  border:1px solid #edbb72;
+  box-shadow:0 2px 10px #41100d45;
+}
+#music-toggle::after {
+  content:"";
+  position:absolute;
+  right:-3px;
+  bottom:-2px;
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:#ffda94;
+  font: bold 10px/18px Arial,sans-serif;
+  color:#691616;
+}
+#music-toggle[aria-pressed=false]::after {content:"▶"}
+#music-toggle[aria-pressed=true]::after {content:"Ⅱ"}
+#music-toggle:focus-visible {outline:3px solid #edbb72;outline-offset:3px}
+html {scroll-padding-bottom:84px}
 @media(prefers-reduced-motion:no-preference){
  .cover>*{animation:arrive 1s ease-out both}
 

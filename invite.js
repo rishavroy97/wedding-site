@@ -53,3 +53,36 @@ window.addEventListener('pagehide', () => {
 document.addEventListener('click', firstTap, {capture:true, once:true});
 startMusic();
 
+
+// Play decorative entrances once and honor changes to reduced motion.
+(() => {
+  const find = selector => document.querySelector(selector);
+  if (!("IntersectionObserver" in window)) return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const join = find('.join');
+  const last = find('.journey .shared:last-child');
+  const fronds = find('.fronds');
+  const scenes = [...document.querySelectorAll('#invite, .weds, .journey .day, .stops, .join, .shared, .resort, #rsvp')];
+  let enabled = true;
+  function show(el) {
+    el.classList.add('play');
+    if (el === last) fronds.classList.add('play');
+    if (el === join) join.nextElementSibling.classList.add('play');
+  }
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting || !enabled) continue;
+      show(entry.target);
+      observer.unobserve(entry.target);
+    }
+  },{rootMargin:'0px 0px -5% 0px'});
+  function configure() {
+    observer.disconnect();
+    enabled = !reduced.matches;
+    document.body.classList.toggle('animated',enabled);
+    for(const el of [...scenes,fronds]) el.classList.remove('play');
+    if(enabled) scenes.forEach(el=>observer.observe(el));
+  }
+  reduced.addEventListener('change', configure);
+  configure();
+})();

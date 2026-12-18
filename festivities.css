@@ -83,3 +83,44 @@ body:has(.ivory :checked) #events .event-icon {color:#985a1b}
  #events .shared small {letter-spacing:.09em}
 }
 
+
+/* Use the upper leaf from the same plant as a foreground layer at each edge. */
+#events .edge-leaves::before,#events .edge-leaves::after {
+  content:"";
+  position:absolute;
+  z-index:1;
+  bottom:0;
+  width:min(20%,292px);
+  aspect-ratio:834/1357;
+  background:url("assets/banana-plant.png") center / contain no-repeat;
+  clip-path:polygon(40% 0,100% 0,100% 36%,95% 40%,85% 37%,60% 30%,45% 17%);
+  /* Match the plant pivot so the foreground stays attached throughout the swing. */
+  transform-origin:bottom center;
+  transform:translate(52%,-38%) rotate(39deg) scale(1.25) translate(-45%,60%);
+  filter:brightness(.84);
+}
+#events .edge-leaves::after {right:0}
+#events .edge-leaves::before {
+  left:0;
+  transform:translate(-52%,-38%) scaleX(-1) rotate(39deg) scale(1.25) translate(-45%,60%);
+}
+@media(max-width:760px){
+  #events .edge-leaves::before,#events .edge-leaves::after {width:22%}
+}
+
+/* Curved stems sit underneath the leaf blades and share their pivot. */
+#events .leaf-stems::before,#events .leaf-stems::after {
+  content:"";
+  position:absolute;
+  bottom:0;
+  z-index:1;
+  width:min(20%,292px);
+  aspect-ratio:834/1357;
+  transform-origin:bottom center;
+  background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 651'%3E%3Cpath d='M395 348 Q365 522 400 665' stroke='%2332321b' stroke-width='14' fill='none'/%3E%3Cpath d='M395 348 Q365 522 400 665' stroke='%23646736' stroke-width='10' fill='none'/%3E%3Cpath d='M393 348 Q363 522 398 665' stroke='%23aba269' stroke-width='3' fill='none'/%3E%3C/svg%3E");
+}
+#events .leaf-stems::before {left:0;transform:translateX(-6%) scaleX(-1)}
+#events .leaf-stems::after {right:0;transform:translateX(6%)}
+@media(max-width:760px){
+  #events .leaf-stems::before,#events .leaf-stems::after {width:22%}
+}

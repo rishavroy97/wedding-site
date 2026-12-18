@@ -105,6 +105,68 @@ main > .cover {padding-bottom:clamp(56px,7vw,80px)}
   .cover > .banner {grid-row:2}
   .cover > .action {grid-row:4;justify-self:center;margin-block:28px}
 }
+
+/* Scroll-triggered invitation artwork */
+@media(prefers-reduced-motion:no-preference){
+  /* Only decorative layers move. All dates, names and controls stay in place. */
+  #invite.play {overflow:clip}
+  #invite.play::before,#invite.play::after {
+    animation:unroll 1.35s both, sway 3.6s ease-in-out 1.35s infinite;
+    transform-origin:top left;
+  }
+  #invite.play::after {transform-origin:top right;animation-delay:90ms,1.44s;animation-duration:1.35s,4s;--tilt:-1deg}
+  /* Keep the top strand fixed while the hanging ends drift. */
+  @keyframes sway {
+    0%,100% {transform:skewX(0deg)}
+    37% {transform:skewX(calc(3.6 * var(--tilt,1deg)))}
+    76% {transform:skewX(calc(-.55 * var(--tilt,1deg)))}
+  }
+  @keyframes unroll {
+    0% {translate:0 calc(-1 * min(55vw,620px));rotate:var(--tilt,1deg);animation-timing-function:cubic-bezier(.28,.02,.38,1)}
+    70% {translate:0 0;rotate:var(--tilt,1deg);animation-timing-function:ease-out}
+    82% {translate:0 -5px;rotate:calc(-.45 * var(--tilt,1deg))}
+    100% {translate:0 0;rotate:0deg}
+  }
+  .weds.play::before,.weds.play::after {animation:flourish .88s ease-out both}
+  @keyframes flourish {from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+  .day.play::before,.day.play::after {animation:rule .72s ease-out both;transform-origin:right}
+  .day.play::after {transform-origin:left}
+  @keyframes rule {from{scale:0 1}to{scale:1 1}}
+  .stops.play>div::after,.day+.shared.play::after {animation:thread .45s ease-out both;transform-origin:top}
+  @keyframes thread {from{scale:1 0}to{scale:1 1}}
+  .stops.play>div::before,.shared.play::before {animation:gem .5s .25s both}
+  @keyframes gem {from{scale:0}70%{scale:1.18}to{scale:1}}
+  .play .event-icon {animation:ink .6s .32s both}
+  @keyframes ink {from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+  .join.play {animation:draw 1.15s ease-in-out both}
+  @keyframes draw {from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}
+  .join.play+.shared.play::before {animation-delay:.98s}
+  .join.play+.shared.play .event-icon {animation-delay:1.07s}
+  .fronds.play::before,.fronds.play::after,
+  .fronds.play :is(.edge-leaves,.leaf-stems)::before,.fronds.play :is(.edge-leaves,.leaf-stems)::after {transform-origin:bottom center;animation:breeze 4.2s ease-in-out infinite}
+  .fronds.play::after,.fronds.play :is(.edge-leaves,.leaf-stems)::after {animation-delay:.45s;animation-duration:4.7s;--lean:-4.5deg}
+  @keyframes breeze {0%,100%{rotate:0deg}32%{rotate:var(--lean,4.5deg)}72%{rotate:calc(-.55 * var(--lean,4.5deg))}}
+  #venue .resort.play {
+    mask-image:linear-gradient(to right,transparent 0%,#000 12%,#000 88%,transparent 100%);
+    mask-size:200% 100%;mask-repeat:no-repeat;
+    animation:etch 1.85s ease-in-out both;
+  }
+  @keyframes etch {from{mask-position:200% 0}to{mask-position:50% 0}}
+  #rsvp {position:relative;overflow:hidden;vertical-align:middle}
+  #rsvp.play::after {
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(110deg,transparent 31%,#ffd47e38 45%,#fff6ca99 50%,#ffd47e38 55%,transparent 69%);
+    animation:glint 1.45s .28s both;
+  }
+  @keyframes glint {from{translate:-105% 0}to{translate:105% 0}}
+}
+@media(prefers-reduced-motion:no-preference){
+  .animated #invite:not(.play)::before,.animated #invite:not(.play)::after,
+  .animated .weds:not(.play)::before,.animated .weds:not(.play)::after,
+  .animated .join:not(.play), .animated .resort:not(.play),
+  .animated .day:not(.play)::before,.animated .day:not(.play)::after,
+  .animated :is(.stops,.shared):not(.play) .event-icon {opacity:0}
+}
 @media(prefers-reduced-motion:no-preference){
  .cover>*{animation:arrive 1s ease-out both}
 

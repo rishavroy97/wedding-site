@@ -19,7 +19,10 @@
 <link rel="stylesheet" href="invitation.css">
 <link rel="stylesheet" href="festivities.css">
 <link rel="stylesheet" href="venue.css">
-<link rel="stylesheet" href="language.css"><script defer src="invite.js"></script><script defer src="language.js"></script>
+<link rel="stylesheet" href="language.css">
+<link rel="stylesheet" href="story.css">
+<script defer src="story.js"></script>
+<script defer src="invite.js"></script><script defer src="language.js"></script>
 <header>
 <svg class="paper-grain" aria-hidden="true" focusable="false" width="100%" height="100%">
   <defs>
@@ -32,7 +35,7 @@
   <rect width="100%" height="100%" fill="url(#paper-header)"/>
 </svg>
 <a class="mark" href="#home">T <i>&amp;</i> R</a>
-<nav><a href="#invite">Invitation</a><a href="#events">Festivities</a><a href="#venue">Venues</a></nav>
+<nav><a href="#invite">Invitation</a><a href="#story">Our story</a><a href="#events">Festivities</a><a href="#venue">Venues</a></nav>
 <div class="controls"><div class="languages" role="group" aria-label="Language"><button type="button" lang="en" data-lang="en">EN</button><button type="button" lang="bn" data-lang="bn">বাংলা</button></div><label class="ivory" title="Switch between dark and light mode">
   <input type="checkbox" role="switch" aria-label="Light mode" autocomplete="off">
   <span aria-hidden="true">
@@ -78,6 +81,37 @@ Daughter of Mr. Chanchal Kumar Chattopadhyay &amp; Mrs. Piyali Chattopadhyay
 <em class="weds">weds</em>
 <h3>Rishav Roy</h3>
 Son of Mr. Sanjib Roy &amp; Mrs. Mitali Roy
+</section>
+<div class="zari" aria-hidden="true"></div>
+<section id="story" aria-labelledby="story-title">
+<svg class="paper-grain" aria-hidden="true" focusable="false" width="100%" height="100%">
+  <defs>
+    <!-- Sample the empty centre of the original sky, above the crowns. -->
+    <pattern id="paper-story" width="240" height="168" patternUnits="userSpaceOnUse"
+             viewBox="530 100 300 210" overflow="hidden">
+      <image href="assets/couple.png" width="1195" height="1316"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#paper-story)"/>
+</svg>
+
+<h2 id="story-title">Our Story</h2>
+<div class="album portrait" role="region" tabindex="0" aria-label="Our photographs">
+<div class="prints" aria-live="polite" aria-atomic="true"></div>
+<div class="turn"><button type="button" aria-label="Previous photograph">←</button><div class="dots"></div><button type="button" aria-label="Next photograph">→</button></div>
+</div>
+<details class="story-more">
+<summary><span>Read our story</span><span>Hide our story</span></summary>
+<p class="story-intro">Miles apart, always close at heart.</p>
+<ol class="chapters">
+<li><small>February 2022</small><h3>Where It All Began</h3><p>A little hello in Bengaluru changed everything.</p></li>
+<li><small>2023–2026</small><h3>Love Across Time Zones</h3><p>Three cities, endless FaceTimes, countless stories, one love.</p></li>
+<li><small>2026</small><h3>A Yes to Forever</h3><p>One beautiful question, a lifetime of promises.</p></li>
+<li><small>January 29, 2027</small><h3>The Beginning of Always</h3><p>No more counting miles, just making memories.</p></li>
+</ol>
+<p class="story-signoff">From a little hello to a lifetime of us.</p>
+</details>
+
 </section>
 <div class="zari" aria-hidden="true"></div>
 <section id="events">

@@ -11,7 +11,7 @@ for (const file of ['templates/banner.html', 'templates/banner.css', 'assets/cou
   }
 }
 
-const sections = ['head', 'header', 'banner', 'invitation', 'festivities', 'venue', 'closing', 'end'];
+const sections = ['head', 'header', 'banner', 'invitation', 'story', 'festivities', 'venue', 'closing', 'end'];
 const paper = read('templates/paper.svg');
 const border = read('templates/alpana-border.svg');
 const ornaments = ['left','right'].map(side => border.replaceAll('BORDER_ID', 'vine-' + side)).join('');

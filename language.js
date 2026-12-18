@@ -1,4 +1,25 @@
 const bengali = {
+  "Read our story":"আমাদের গল্প পড়ুন",
+  "Hide our story":"গল্পটি গুটিয়ে নিন",
+  "Our Story":"আমাদের গল্প",
+  "Miles apart, always close at heart.":"দূরত্ব যতই হোক, মনে মনে সবসময় কাছাকাছি।",
+  "February 2022":"ফেব্রুয়ারি ২০২২",
+  "Where It All Began":"যেখানে গল্পের শুরু",
+  "A little hello in Bengaluru changed everything.":"বেঙ্গালুরুতে ছোট্ট একটা ‘হ্যালো’ বদলে দিল সবকিছু।",
+  "2023–2026":"২০২৩–২০২৬",
+  "Love Across Time Zones":"দুই প্রান্তে দুই সময়",
+  "Three cities, endless FaceTimes, countless stories, one love.":"তিন শহর, ফেসটাইমে ঘণ্টার পর ঘণ্টা, অগুনতি গল্প আর এক ভালোবাসা।",
+  "2026":"২০২৬",
+  "A Yes to Forever":"সারাজীবনের জন্য ‘হ্যাঁ’",
+  "One beautiful question, a lifetime of promises.":"একটা সুন্দর প্রশ্ন, সারা জীবনের অঙ্গীকার।",
+  "January 29, 2027":"২৯ জানুয়ারি ২০২৭",
+  "The Beginning of Always":"একসঙ্গে পথচলার শুরু",
+  "No more counting miles, just making memories.":"আর দূরত্ব মাপতে হবে না। এবার একসঙ্গে স্মৃতি গড়ার পালা।",
+  "From a little hello to a lifetime of us.":"ছোট্ট একটা ‘হ্যালো’ থেকে সারাজীবন একসঙ্গে।",
+  "Our story":"আমাদের গল্প",
+  "Previous photograph":"আগের ছবি",
+  "Next photograph":"পরের ছবি",
+  "Our photographs":"আমাদের ছবি",
   "Titas":"তিতাস",
   "&":"ও",
   "Rishav":"ঋষভ",
@@ -115,4 +136,3 @@ switches.forEach(btn => btn.addEventListener('click', () => {
   url.searchParams.set('lang',lang);
   try { history.replaceState(null,'',url); } catch {}
 }));
-

@@ -34,7 +34,7 @@ body:not(:has(.ivory :checked)) .cover {
   background:radial-gradient(ellipse at center,var(--glow),transparent 80%);
 }
 body:not(:has(.ivory :checked)) .red {
-  background:var(--red); outline-color:currentColor;
+  background:var(--red); --rule-color:currentColor;
 }
 body:not(:has(.ivory :checked)) .red :is(em,small) {color:inherit}
 body:not(:has(.ivory :checked)) b {color:inherit}
@@ -45,7 +45,7 @@ body:not(:has(.ivory :checked)) article img {
 #closing .farewell-vine {display:none}
 body:has(.ivory :checked) #venue {
   background:linear-gradient(#f0d6a8,#e5bb83);
-  outline-color:#a66b34;
+  --rule-color:#a66b34;
 }
 body:has(.ivory :checked) #closing {
   display:flex;

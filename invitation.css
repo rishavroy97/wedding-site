@@ -8,13 +8,13 @@
   position:absolute;
   pointer-events:none;
   top:13px;
-  left:14px;
+  left:4px;
   width:min(21%,300px);
   height:calc(100% - 38px);
   /* Each side occupies 166 of the 549 units in the original artwork. */
   background:url("assets/garlands.svg") top left / 330.72% auto no-repeat;
 }
-#invite::after {left:auto;right:14px;background-position:top right}
+#invite::after {left:auto;right:4px;background-position:top right}
 @media(max-width:1100px){
   /* Keep the heading below the curved strands; only the outer tassels hang lower. */
   #invite {
@@ -35,6 +35,14 @@
   #invite h2{font-size:clamp(30px,8.6vw,43px);margin-bottom:22px}
   #invite p{max-width:38ch}
   #invite h3{font-size:min(7.5vw,32px)}
+}
+@media(max-width:540px){
+  /* Keep the lead-in and the invitation stable as mobile browser bars retract. */
+  main > .cover, #invite {
+    min-height:100vh;
+    min-height:100svh;
+  }
+  #invite {align-content:start;padding-top:32vw}
 }
 #invite .weds {
   display:flex;

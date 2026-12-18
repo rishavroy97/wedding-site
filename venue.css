@@ -1,7 +1,7 @@
 #venue.red {
   background:#f1dfbb;
   color:#73341e;
-  outline-color:#b99159;
+  --rule-color:#b99159;
   position:relative;
   isolation:isolate;
   --sketch-width:max(21vw,clamp(340px,40vw,620px));

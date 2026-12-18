@@ -18,7 +18,8 @@ const ornaments = ['left','right'].map(side => border.replaceAll('BORDER_ID', 'v
 const html = sections.map(name => {
   const part = read('templates/' + name + '.html').replace('<!-- theme switch -->', () => read('templates/themes.html')).replace('<!-- farewell border -->', () => ornaments.replaceAll('vine-', 'farewell-')).replace('<!-- alpana -->', () => ornaments).replace('<!-- event icons -->', () => read('templates/event-icons.svg'));
   if (name === 'banner') return part;
-  return part.replace(/^<(?:section|header)\b[^>]*>/, opening =>
+  const divider = !part.startsWith('<section') ? '' : '<div class="zari" aria-hidden="true"></div>\n';
+  return divider + part.replace(/^<(?:section|header)\b[^>]*>/, opening =>
     opening + '\n' + paper.replaceAll('PAPER_ID', 'paper-' + name));
 }).join('');
 const css = read('templates/base.css') + read('templates/banner.css');

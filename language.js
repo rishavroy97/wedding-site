@@ -118,7 +118,7 @@ for (const el of document.querySelectorAll('[aria-label],[title],[alt]')) {
 function setLanguage(lang) {
   const isBN = lang === 'bn';
   document.documentElement.lang = lang;
-  document.title = isBN ? 'তিতাস ও ঋষভ | ২৯ জানুয়ারি ২০২৭' : originalTitle;
+  document.title = isBN ? 'তিতাস ও ঋষভ | ২৯–৩১ জানুয়ারি ২০২৭ | শান্তিনিকেতন ও কলকাতা' : originalTitle;
   renderers.forEach(render => render(isBN));
   switches.forEach(btn => btn.setAttribute('aria-pressed',String(btn.dataset.lang === lang)));
   countdown();

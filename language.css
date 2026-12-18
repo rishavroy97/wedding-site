@@ -1,0 +1,26 @@
+@font-face{font-family:Tiro;src:url(assets/tirobangla.ttf) format("truetype");font-display:swap}
+@font-face{font-family:NotoBN;src:url(assets/notoserifbengali.ttf) format("truetype");font-display:swap}
+.languages{display:flex;border:1px solid var(--gold);border-radius:24px;padding:2px}
+.languages button{border:none;border-radius:20px;width:auto;padding:0 12px;height:36px;font:600 13px Arial,sans-serif}
+.languages [lang=bn]{font:16px NotoBN,serif}
+.languages button[aria-pressed=true]{background:var(--gold);color:#402014}
+.languages button:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+html:lang(bn) :is(nav,.action,main section:not(.cover),main section:not(.cover) *){font-family:NotoBN,serif;letter-spacing:normal;text-transform:none;line-height:1.65;font-style:normal}
+html:lang(bn) body :is(#invite,#events,#venue,#closing) :is(h2,h3,h4,.day,.weds){font-family:Tiro,serif;line-height:1.4;font-weight:400;font-style:normal}
+html:lang(bn) :is(nav,.action,main section:not(.cover) small){font-size:15px}
+@media(max-width:960px){
+ header{flex-wrap:wrap;padding:8px 5% 12px}
+ header nav{order:3;width:100%;justify-content:space-evenly;margin-top:8px}
+}
+@media(max-width:420px){
+ .controls{gap:6px}
+ .languages button{padding:0 9px}
+ html:lang(bn) nav{font-size:14px}
+}
+html[lang=bn] .banner figcaption{font-family:Tiro,serif;font-size:3cqw}
+html[lang=bn] .banner [lang]{font-family:Tiro,serif}
+html[lang=bn] .banner h1{font:400 7.1cqw/1.26 Tiro,serif;letter-spacing:normal}
+html[lang=bn] .banner i{font-style:normal}
+html[lang=bn] .banner .tag{font:3.05cqw/1.4 NotoBN,serif}
+html[lang=bn] .banner strong{font:600 3.25cqw/1.3 NotoBN,serif;margin:.55cqw auto .2cqw}
+html[lang=bn] .banner small{display:block;font:2.66cqw/1.35 NotoBN,serif;letter-spacing:normal}
